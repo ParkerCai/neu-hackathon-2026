@@ -33,3 +33,7 @@ Thumbs.db
 *.db
 *.sqlite3
 uploads/
+venv/
+dist/
+uploads/
+.env
